@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a1c26"><meta name="description" content="社会学幻想自走棋。与二十五位学者同游第七码头，或在七街论阵与七名对手一较高下。"><title>群学异闻录 · 七街论阵与第七码头 | v2.2.1</title><link rel="preload" as="image" href="atlas-e3245cceaa68.webp" fetchpriority="high"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent} :root{color-scheme:dark;--blue:#0a202e;--paper:#f4e9cf;--gold:#edcd8c;--brass:#b18a50;--mint:#85e9d2;--grey:#adc3c9;--line:#977f55a8;--serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;--sans:"PingFang SC","Microsoft Yahei",system-ui,sans-serif;--head:68px;--foot:174px;--guide:40px;--p:clamp(16px,2.1vw,45px);--rail:clamp(205px,18vw,295px)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a1c26"><meta name="description" content="社会学幻想自走棋。与二十五位学者同游第七码头，或在七街论阵与七名对手一较高下。"><title>群学异闻录 · 七街论阵与第七码头 | v2.2.2</title><link rel="preload" as="image" href="atlas-e3245cceaa68.webp" fetchpriority="high"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent} :root{color-scheme:dark;--blue:#0a202e;--paper:#f4e9cf;--gold:#edcd8c;--brass:#b18a50;--mint:#85e9d2;--grey:#adc3c9;--line:#977f55a8;--serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;--sans:"PingFang SC","Microsoft Yahei",system-ui,sans-serif;--head:68px;--foot:174px;--guide:40px;--p:clamp(16px,2.1vw,45px);--rail:clamp(205px,18vw,295px)}
 body{margin:0;color:var(--paper);background:#071925;font:16px/1.55 var(--sans);font-variant-numeric:tabular-nums}h1,h2,h3,h4,blockquote,p{margin:0}button,select,input{font:inherit;color:inherit}button{appearance:none;border:none;cursor:pointer;background:none;padding:0;touch-action:manipulation;transition:background-color .14s,filter .14s,box-shadow .14s,transform .14s}button:not(:disabled):hover{filter:brightness(1.2)}button:active:not(:disabled){transform:translateY(1px)}button:disabled{cursor:default;opacity:.46}button:focus-visible,summary:focus-visible{outline:2px solid #8affda;outline-offset:2px}b,strong{font-weight:600}svg{display:inline-block;width:1.22em;height:1.22em;flex:none;vertical-align:middle;pointer-events:none}button svg{vertical-align:-.22em}a{color:var(--mint);text-underline-offset:4px}small{font-size:13px}em{font-style:normal}::selection{background:#805e31}::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-thumb{background:#887550;border-radius:2px}
 #game{isolation:isolate;position:relative;display:grid;grid-template-rows:var(--head) minmax(0,1fr) var(--guide) var(--foot);height:100vh;height:100dvh;min-height:630px;overflow:hidden;background:#0c2636;user-select:none}
 #game:before,#game:after{content:"";position:absolute;inset:0 0 var(--foot);z-index:-2;background:url("town-e4bf72217b15.webp") center 35%/cover no-repeat}#game:after{z-index:-1;background:linear-gradient(90deg,#03152175,transparent 31%,transparent 69%,#03152175),linear-gradient(#03132348,transparent 32%,#0720300d 75%,#071b29bc 100%);pointer-events:none}
@@ -920,6 +920,95 @@ body{margin:0;color:var(--paper);background:#071925;font:16px/1.55 var(--sans);f
 #qun .q-right .q-unit .face{width:32px;height:32px}
 .q-left .q-place{padding:4px 5px}
 .q-habit{font-size:13px}
+}
+
+/* 七街论阵 · 四种起手阵 */
+.q-starts{align-items:stretch}
+.q-random .q-snames{color:#f1ce8e;letter-spacing:.14em}
+#qun .q-card .q-seal{--ink:#326669;display:grid;place-items:center;color:#ffe1a1;font:italic 600 clamp(20px,3vw,34px)/1 Georgia,serif;text-shadow:0 1px 3px #09242e;background:radial-gradient(circle at center,transparent 55%,#ffd88d88 56%,transparent 59%),radial-gradient(circle at 40% 30%,var(--ink),#102535 85%);box-shadow:inset 0 0 0 2px #142738,0 2px 4px #0005}
+#qun .q-card .q-seal:nth-child(2){--ink:#987044}
+#qun .q-card .q-seal:nth-child(3){--ink:#685482}
+.q-coinboard+.q-encounter{color:var(--teal)}
+.q-reveal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-evenly;gap:4px;padding:6px;border-block:1px solid #f4c37547;background:linear-gradient(90deg,transparent,#1d4347cc 25% 75%,transparent);color:#ffe2aa;font-size:15px}
+.q-reveal>span{display:flex;align-items:center;gap:5px;white-space:nowrap}
+#qun .q-reveal .face{height:auto;width:32px;border-radius:50%}
+@media(min-width:691px){
+ .q-setup .q-wrap{max-width:1120px;width:min(100% - 32px,1120px)}
+ #qun .q-starts .q-card .face{width:clamp(39px,calc(8.25vw - 22px),68px)}
+ .q-starts .q-card{justify-content:flex-start;padding-inline:7px}
+ .q-starts .q-card small{font-size:13px;text-wrap:balance}
+ .q-starts .q-snames{font-size:clamp(12px,1.46vw,16px)}
+ .q-starts .q-tick{right:7px;top:7px}
+ .q-starts .q-card strong{font-size:clamp(18px,2.2vw,24px)}
+}
+@media(max-width:730px){
+ .q-reveal{font-size:13px;gap:3px;padding:4px 0}
+ #qun .q-reveal .face{width:23px}
+ .q-reveal>span{gap:3px}
+}
+@media(max-width:690px){
+ .q-starts .q-card{padding:10px;row-gap:2px}
+ .q-starts .q-card small{font-size:12px}
+ .q-setup .q-wrap{padding-block:8px}
+ .q-setup .q-kicker{font-size:12px}
+ .q-setup .q-wrap h1{font-size:32px}
+ .q-setup .q-options{margin-top:10px}
+ .q-setup .q-wide{margin-top:12px}
+}
+@media(max-height:730px) and (max-width:690px){
+ .q-setup .q-kicker,.q-setup .q-caption{display:none}
+ .q-setup .q-wrap h1{font-size:27px;margin:0 0 4px}
+ .q-setup .q-starts{gap:6px}
+ .q-starts .q-card{padding:6px 8px}
+ .q-setup .q-wrap #q-dd{margin-top:6px}
+}
+@media(max-width:359px){
+ .q-starts .q-card{column-gap:5px;padding-inline:6px}
+ .q-starts .q-card .face+.face{margin-left:-11px}
+ .q-starts .q-card .q-snames{font-size:12px}
+}
+@media(max-width:690px){
+ #q-level .q-opt{font-size:14px;white-space:nowrap}
+}
+@media(max-height:620px) and (max-width:690px){
+ .q-setup .q-wrap{padding:0 0 5px}
+ .q-setup h1+p{display:none}
+ .q-setup .q-starts,.q-setup #q-level,.q-setup .q-wide{margin-top:5px}
+ .q-starts .q-card{row-gap:1px;padding-block:5px}
+ .q-starts .q-card strong{font-size:17px}
+ .q-setup .q-menu{min-height:46px}
+ .q-flip .q-tossdesk .q-coinboard{min-height:208px}
+ .q-flip .q-tossdesk .q-toss{padding-block:6px}
+ .q-flip .q-tossdesk .q-penny{width:46px}
+ .q-flip .q-tossdesk .q-choice{margin-block:4px}
+ .q-flip .q-reveal{font-size:12px;padding:3px 0}
+ #qun .q-flip .q-reveal .face{width:20px}
+}
+@media(min-width:731px){
+ .q-flip .q-rivercol:has(.q-reveal) .q-coinboard{height:clamp(330px,calc(100dvh - 223px),720px)}
+}
+@media(min-width:691px) and (max-height:560px){
+ .q-setup .q-kicker,.q-setup .q-caption,.q-setup h1,.q-setup h1+p{display:none}
+ .q-setup .q-wrap{padding:0 0 4px}
+ .q-setup .q-menu{min-height:46px}
+ .q-setup .q-options,.q-setup .q-wrap #q-dd,.q-setup .q-wide{margin-top:6px}
+ .q-setup .q-wide{min-height:44px}
+ .q-setup .q-starts .q-card{padding:8px 5px}
+}
+@media(min-width:731px) and (max-height:560px){
+ .q-flip .q-menu{min-height:46px}
+ .q-flip .q-tossdesk{padding-bottom:4px}
+ .q-flip .q-rivercol{gap:2px}
+ .q-flip .q-encounter{min-height:26px}
+ .q-flip .q-rivercol .q-coinboard{height:max(208px,calc(100dvh - 133px))}
+ .q-flip .q-rivercol:has(.q-reveal) .q-coinboard{height:max(208px,calc(100dvh - 169px))}
+ .q-flip .q-reveal{font-size:13px;padding:3px}
+ #qun .q-flip .q-reveal .face{width:22px}
+ .q-flip .q-tossdesk .q-penny{width:62px;margin:0 auto 4px}
+ .q-flip .q-tossdesk .q-penny b{font-size:25px}
+ .q-flip .q-tossdesk .q-toss{padding:12px}
+ .q-flip .q-tossdesk .q-heard{display:none}
+ .q-flip .q-tossdesk .q-choice{margin-block:8px}
 }
 
 /* 对战 2.1 · 复盘桌 */
@@ -7482,6 +7571,7 @@ startGame();sound=globalThis.Arena?.soundChoice?.()??sound;for(const entry of g.
 'use strict';
 const names=['你','桥西书局','河湾互助社','南门印社','东街夜报','旧书摊','钟楼学会','远帆商会'];
 const starters=[[1,11,21],[2,7,21],[3,6,23]];
+const randomStarter=starters.length;
 const favourites=[[],[6,5],[2,22],[11,14],[3,8],[7,17],[1,18],[10,4]];
 const cap=r=>r===1?3:r<=3?4:r<=5?5:6;
 const base=r=>r<=3?2:r<=7?4:r<=11?7:r<=15?10:14;
@@ -7680,11 +7770,15 @@ function begin(g){
 function newGame(difficulty=1,starter=0,seed=(Math.random()*4294967296)>>>0){
  const g={seed:seed>>>0,rng:(seed^0x31373933)>>>0,coinRng:(seed^0x73391122)>>>0,bonus:League.bonus,difficulty:integer(difficulty,3)?difficulty:1,round:1,players:[],log:[],results:[],income:{base:0,interest:0,free:false},finished:false};
  g.draw=shuffle(g,seats.slice());
+ // 入席才抽签，独立的随机序列不影响赛程、对手、商店和铜钱。
+ if(starter===randomStarter)g.randomOpening=true;
  for(let i=0;i<8;i++){
   const preferred=[0,2,1,0,2,1,0,1][i];
-  const pack=i===0?(integer(starter,3)?starter:0):(rnd(g)<.78?preferred:Math.floor(rnd(g)*3));
-  const units=starters[pack].map((id,j)=>({id,copies:1,level:1,gear:null,slot:(pack===2?[1,9,2]:[1,10,5])[j]}));
+  const pack=i===0?(integer(starter,randomStarter+1)?starter:0):(rnd(g)<.78?preferred:Math.floor(rnd(g)*starters.length));
+  const ids=pack===randomStarter?shuffle({rng:(g.seed^0x51554e33)>>>0},DATA.scholars.map(s=>s.id)).slice(0,cap(1)):starters[pack];
+  const units=ids.map((id,j)=>({id,copies:1,level:1,gear:null,slot:(pack===2?[1,9,2]:[1,10,5])[j]}));
   const p={name:names[i],seat:i,gold:5,hp:40,wins:0,units,bag:[],shop:[],gearShop:[],lock:-1,gearLock:-1,free:false,bought:{},invited:false,lossStreak:0,history:[],last:Array(8).fill(0),met:Array(8).fill(0),lastGhost:0,ghosts:0};
+  if(pack===randomStarter)arrange(p,1,[],0);
   p.opening=snapshot(p);
   for(const k of ['rng','shopRng','gearRng'])p[k]=(rnd(g)*4294967296)>>>0;
   g.players.push(p);
@@ -7938,7 +8032,7 @@ function next(g){
  g.round++;begin(g);
 }
 const prep=fn=>(g,...args)=>g.phase==='prep'?fn(g.players[0],g,...args):notPrep;
-const League=globalThis.League={names,starters,cap,base,invitePrice,sellPrice,bonus:1,newGame,guess,choose,start,settle,next,
+const League=globalThis.League={names,starters,randomStarter,cap,base,invitePrice,sellPrice,bonus:1,newGame,guess,choose,start,settle,next,
  buy:prep((p,g,j)=>integer(j,4)?take(p,g.round,p.shop[j],j):'请重新选牌'),
  buyGear:prep((p,g,j)=>takeGear(p,j)),
  lock:prep((p,g,gear,j)=>lock(p,gear,j)),
@@ -9155,17 +9249,20 @@ function home(){
  '<div class="q-gates">'+
  btn(ongoing?'resume':'setup','<span class="q-emblem">'+icon('fight')+'</span><div><small>对战模式　·　八席争魁</small><b>七街论阵</b><span>'+(ongoing?'继续第 '+q.round+' 轮　·　'+levels[q.difficulty]:'抛一枚铜钱，与七位常客过招')+'</span></div>'+next,'q-gate q-bright')+
  btn('story','<span class="q-emblem">'+icon('book')+'</span><div><small>剧情模式　·　三幕十二关</small><b>第七码头</b><span>'+(chapter?'继续调查　·　第 '+chapter+' 关':'跟着阿禾，查清七张收条的来历')+'</span></div>'+next,'q-gate')+'</div>'+
- '<div class="q-homefoot"><span>v2.2.1</span>'+btn('demo',icon('grid')+' 试一手 · 韦伯换位','q-slim')+(ongoing?btn('setup','另开一局对战 '+next,'q-slim'):'')+'</div></div>');
+ '<div class="q-homefoot"><span>v2.2.2</span>'+btn('demo',icon('grid')+' 试一手 · 韦伯换位','q-slim')+(ongoing?btn('setup','另开一局对战 '+next,'q-slim'):'')+'</div></div>');
 }
 function story(){
  clear();screen='story';arena.innerHTML='';document.body.classList.remove('qun-lobby');
  if(!storyStarted){storyStarted=true;launchStory()}else{resizeBoard();requestAnimationFrame(drawBoard);if(pop==='settings')closeModal();header();if(isPlaying()){combatDock();combatInfo()}}
 }
 function setup(){
+ const tick='<span class="q-tick">'+icon('check')+'</span>';
+ const sealed='<div class="q-faces" aria-hidden="true">'+'<span class="face q-seal">?</span>'.repeat(3)+'</div>';
  page('setup',top(btn('home',prev+' 主界面','q-slim'))+'<div class="q-wrap">'+inn('七街会馆　／　八席对战')+
  '<h1>七街论阵</h1><p>前七轮与每人各战一次，之后淘汰争魁。</p>'+
- '<div id="q-level" class="q-options">'+levels.map((n,i)=>btn('diff:'+i,i?n:'漫游 · 初次推荐','q-opt')).join('')+'</div><p id="q-dd"></p>'+
- '<div class="q-options q-starts">'+L.starters.map((ids,n)=>btn('starter:'+n,'<span class="q-tick">'+icon('check')+'</span><strong>'+starters[n]+'</strong>'+faceSet(ids)+'<div class="q-snames">'+ids.map(i=>h(i).name).join(' · ')+'</div><small>'+starterInfo[n]+'</small>','q-card')).join('')+'</div>'+
+ '<div id="q-level" class="q-options">'+levels.map((n,i)=>btn('diff:'+i,i?n:'漫游 · 推荐','q-opt')).join('')+'</div><p id="q-dd"></p>'+
+ '<div class="q-options q-starts" role="group" aria-label="选择初始阵容">'+L.starters.map((ids,n)=>btn('starter:'+n,tick+'<strong>'+starters[n]+'</strong>'+faceSet(ids)+'<div class="q-snames">'+ids.map(i=>h(i).name).join(' · ')+'</div><small>'+starterInfo[n]+'</small>','q-card')).join('')+
+ btn('starter:'+L.randomStarter,tick+'<strong>随机三人</strong>'+sealed+'<div class="q-snames">入席时揭晓</div><small>'+D.scholars.length+' 人等概率抽取，互不重复。</small>','q-card q-random')+'</div>'+
  '<div class="q-centre">'+btn('join','入席对战 '+next,'q-cta q-wide')+'</div><p class="q-caption">每轮猜一次先后手　·　准备不限时　·　可中途续局</p></div>');
  options()
 }
@@ -9173,6 +9270,7 @@ function options(){
  for(let el of arena.querySelectorAll('.q-options button')){
   let [name,v]=el.dataset.q.split(':');el.setAttribute('aria-pressed',+v===(name==='diff'?diff:opening))
  }
+ arena.querySelector('[data-q="join"]').innerHTML=(opening===L.randomStarter?'抽签入席 ':'入席对战 ')+next;
  by('dd').textContent=['对手主要忙着招人合卡，站位较固定。适合初次入席。','对手会查看你的上轮阵图，试着换路牵制主力。','对手会记住你近几轮的习惯，临近淘汰时全力补强。'][diff]
 }
 function start(){
@@ -9260,7 +9358,8 @@ function coinPage(toss=false){
   page('flip',titleBar()+'<div class="q-tossdesk"><div class="q-rivercol">'+
    '<div class="q-encounter">'+btn('scout',crest220(q.opponent,27)+'<b>'+rivalName()+'</b><em>'+them().hp+' 点</em>'+icon('eye'),'q-text')+'<small>'+habits[q.opponent]+'</small></div>'+
    '<div class="q-coinboard"><canvas id="q-board" aria-label="上方是对手公开阵容，下方是我方阵容"></canvas></div>'+
-   '<div class="q-encounter"><b>你 · '+me().hp+' 点</b><small>'+live().length+' 人在阵　'+cost(bal)+' 金</small></div></div>'+
+   '<div class="q-encounter"><b>你 · '+me().hp+' 点</b><small>'+live().length+' 人在阵　'+cost(bal)+' 金</small></div>'+
+   (q.randomOpening&&q.round===1?'<div class="q-reveal" role="group" aria-label="本局抽中的三位学者">'+me().opening.map(u=>'<span>'+face(u.id)+h(u.id).name+'</span>').join('')+'</div>':'')+'</div>'+
    '<div class="q-toss" id="q-draw" aria-live="polite"></div></div>');
   grid=ArenaBoard.create(by('board'),{});
   grid.set({units:[live(),q.scout],prep:true,readOnly:true,mirror:q.mirror,opening:q.round===1,label:oldLabel()})
@@ -9667,6 +9766,7 @@ function standing(){
 }
 function guide(){
  popup('七街论阵 · 玩法手册','<p>你与七位电脑对手各带 40 群学点。前七轮轮流交手，此后按交手历史和余点配对。点数耗尽即出局，进前四算上榜，留到最后夺魁。</p>'+
+ '<p>开局可选一套推荐阵容，或选「随机三人」。入席时从全部 '+D.scholars.length+' 位学者中等概率抽出三位，不重复。三人都是一级，自动上阵。续局保留原签。</p>'+
  '<div class="q-quote">猜中日纹或月纹，就能挑先后手。猜错由电脑随机挑。先手队每拍整队先攻，前排到后排依次行动，同排从左到右。后手队在备战时多拿 '+L.bonus+' 金。</div>'+
  '<h3>这一轮怎么打</h3><p>看上方对手旧阵，招募学者，买入宝物，点「开战」。每位学者每拍优先攻击同路最前方的敌人，空路就近支援。满 16 拍，比较双方剩余生命占开战总生命的比例，不计盾。第 13 拍起新增治疗与护盾减半。</p>'+
  '<h3>排兵布阵</h3><p>点我方棋灵，再点位置，或直接拖动。先点空格再选候补，能直接上阵。点对方棋灵看瞄准线，再点看详情。前排生命 +8，中排防御 +1，后排远程攻击 +1。两人或四人同组激活羁绊。第一轮 3 人，第 2、4、6 轮各加一席，最多 6 人。点「布阵」可排站位、补空位，已有上阵学者会保留。</p>'+
